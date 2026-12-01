@@ -1,4 +1,4 @@
-_vehicle = vehicle player;
+private _vehicle = vehicle player;
 
 if (_vehicle iskindof "Helicopter") then {
 	if (BCE_HUD_fn) then {
